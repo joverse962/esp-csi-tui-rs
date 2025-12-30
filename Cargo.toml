@@ -1,0 +1,20 @@
+[package]
+name = "csi_scanner"
+version = "0.1.0"
+edition = "2021"
+
+
+[dependencies]
+ratatui = "0.29.0"
+crossterm = "0.27"
+serialport = "4.2"
+regex = "1.10"
+anyhow = "1.0"
+chrono = "0.4"
+rerun = { version = "0.27.2", features = ["web_viewer"] }
+archetype = "0.2.0"
+rustfft = "6.1"
+num-complex = "0.4"
+num-traits = "0.2"
+ndarray = "0.17.1"
+opencv = "0.97.2"
