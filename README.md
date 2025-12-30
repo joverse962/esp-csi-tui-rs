@@ -9,7 +9,9 @@
 </p>
 
 <blockquote align="center">
-  A zero-latency, memory-safe terminal interface for visualizing Wi-Fi Channel State Information (CSI) using Rust and ESP32.
+ Winners of Embedded System Hackathon 
+  <br>
+Hackathon Challenge: WIFI CSI Terminal-based Logging 
 </blockquote>
 
 <br>
